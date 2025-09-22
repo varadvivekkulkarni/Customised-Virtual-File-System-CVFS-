@@ -146,7 +146,7 @@ UAREA uareaobj;
 //
 //  Function Name :     InitialiseUAREA
 //  Description :       It is used to intialise the contents UAREA
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              10/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -162,14 +162,14 @@ void InitialiseUAREA()
         uareaobj.UFDT[i] = NULL;
         i++;
     }
-    cout<<"Marvellous CVFS : UAREA initialised succesfully\n";
+    cout<<"Varad's CVFS : UAREA initialised succesfully\n";
 }
 
 ///////////////////////////////////////////////////////////////////////
 //
 //  Function Name :     InitialiseSuperblock
 //  Description :       It is used to intialise the contents of super block
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              10/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -179,7 +179,7 @@ void InitialiseSuperblock()
     superobj.TotalInodes = MAXINODE;
     superobj.FreeInodes = MAXINODE;
 
-    cout<<"Marvellous CVFS : Superblock initialised succesfully\n";
+    cout<<"Varad's CVFS : Superblock initialised succesfully\n";
 }
 
 
@@ -187,7 +187,7 @@ void InitialiseSuperblock()
 //
 //  Function Name :     CreateDILB
 //  Description :       It is used to create Linked List of Inodes
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              10/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -226,14 +226,14 @@ void CreateDILB()
         i++;
     }
 
-    cout<<"Marvellous CVFS : DILB created succesfully\n";
+    cout<<"Varad's CVFS : DILB created succesfully\n";
 }
 
 ///////////////////////////////////////////////////////////////////////
 //
 //  Function Name :     StartAuxilaryDataInitialisation
 //  Description :       It is used to intialise the Auxilary data
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              10/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -251,14 +251,14 @@ void StartAuxilaryDataInitialisation()
 
     InitialiseUAREA();
     
-    cout<<"Marvellous CVFS : Auxilary data initalised succesfully\n";
+    cout<<"Varad's CVFS : Auxilary data initalised succesfully\n";
 }
 
 ///////////////////////////////////////////////////////////////////////
 //
 //  Function Name :     DisplayHelp
 //  Description :       It is used to Display the information about commands
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              11/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -266,12 +266,12 @@ void StartAuxilaryDataInitialisation()
 void DisplayHelp()
 {
     printf("---------------------------------------------------------\n");
-    printf("----------- Command Manual of Marvellous CVFS -----------\n");
+    printf("----------- Command Manual of Varad's CVFS -----------\n");
     printf("---------------------------------------------------------\n");
 
     printf("man : It is used to display the specific manual page of command\n");
-    printf("exit : It is used to terminate the shell of Marvellous CVFS\n");
-    printf("clear : It is used to clear the console of Marvellous CVFS\n");
+    printf("exit : It is used to terminate the shell of Varad's CVFS\n");
+    printf("clear : It is used to clear the console of Varad's CVFS\n");
     printf("creat : It is used to create new regular file\n");
     printf("unlink : It is used to delete existing file\n");
     printf("stat : It is used to display statistical information about file\n");
@@ -291,7 +291,7 @@ void DisplayHelp()
 //  Description :       It is used to Display the manual page of the command
 //  Input :             It accepts the command name
 //  Output :            Displays the manual details of the command
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              11/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -310,7 +310,7 @@ void ManPage(
     }
     else if(strcmp(name,"exit") == 0)
     {
-        printf("Description : This command is used to terminate the Marvellous CVFS\n");
+        printf("Description : This command is used to terminate the Varad's CVFS\n");
 
         printf("Usage : exit\n");     
     }
@@ -363,7 +363,7 @@ void ManPage(
 //  Description :       It is used to check whether the given file name is exist or not
 //  Input :             It accepts the file name
 //  Output :            It returns boolean value (True : if present False : if not present)
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              11/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -395,7 +395,7 @@ bool IsFileExists(
 //  Description :       It is used to create a new regular file
 //  Input :             It accepts the file name and permission
 //  Output :            It returns the file descriptor
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              11/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
@@ -504,12 +504,12 @@ int CreateFile(
 //  Description :       It is used to delete a regular file
 //  Input :             It accepts the file name
 //  Output :            It returns nothing
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              15/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
 
-// Marvellous CVFS > unlink Demo.txt
+// Varad's CVFS > unlink Demo.txt
 
 int UnlinkFile(
                     char *name         // Name of file
@@ -567,12 +567,12 @@ int UnlinkFile(
 //  Description :       It is used to diplsy the information about all files in the directory
 //  Input :             Nothing
 //  Output :            Nothing
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              15/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
 
-// Marvellous CVFS > ls
+// Varad's CVFS > ls
 
 void ls_file()
 {
@@ -595,12 +595,12 @@ void ls_file()
 //  Description :       It is used to diplsy the information about the given files
 //  Input :             file name
 //  Output :            Nothing
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              15/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
 
-// Marvellous CVFS > stat Demo.txt
+// Varad's CVFS > stat Demo.txt
 
 int stat_file(
                     char *name         // Name of file
@@ -670,12 +670,12 @@ int stat_file(
 //                      Address of buffer which contains data
 //                      Size of data that we want to write
 //  Output :            Number of bytes succesfully written into the file
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              15/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
 
-// Marvellous CVFS > write 3
+// Varad's CVFS > write 3
 
 int write_file(
                     int fd,         // File descriptor of file
@@ -733,12 +733,12 @@ int write_file(
 //                      Address of empty buffer
 //                      Size of data that we want to read
 //  Output :            Number of bytes succesfully read from the file
-//  Author :            Piyush Manohar Khairnar
+//  Author :            Varad Vivek Kulkarni
 //  Date :              15/08/2025
 //
 ///////////////////////////////////////////////////////////////////////
 
-// Marvellous CVFS > read 3 10
+// Varad's CVFS > read 3 10
 
 int read_file(
                 int fd,             // File descriptor  
@@ -800,7 +800,7 @@ int main()
     StartAuxilaryDataInitialisation();
 
     cout<<"---------------------------------------------------------\n";
-    cout<<"--------- Marvellous CVFS Started Succesfully ------------\n";
+    cout<<"--------- Varad's CVFS Started Succesfully ------------\n";
     cout<<"----------------------------------------------------------\n";
     
     while(1)
@@ -809,7 +809,7 @@ int main()
 
         strcpy(str,"");
 
-        printf("\nMarvellous CVFS > ");
+        printf("\nVarad's CVFS > ");
         fgets(str,sizeof(str),stdin);
 
         iCount = sscanf(str,"%s %s %s %s",Command[0],Command[1], Command[2], Command[3]);
@@ -818,31 +818,31 @@ int main()
 
         if(iCount == 1)
         {
-            // Marvellous CVFS > exit
+            // Varad's CVFS > exit
 
             if(strcmp(Command[0], "exit") == 0)
             {
-                printf("Thank you for using Marvellous CVFS\n");
+                printf("Thank you for using Varad's CVFS\n");
                 printf("Deallocating all resources...\n");
 
                 break;
             }
 
-            // Marvellous CVFS > help
+            // Varad's CVFS > help
             
             else if(strcmp(Command[0], "help") == 0)
             {
                 DisplayHelp();
             }
 
-            // Marvellous CVFS > clear
+            // Varad's CVFS > clear
 
             else if(strcmp(Command[0], "clear") == 0)
             {
                 system("clear");
             }
             
-            // Marvellous CVFS > ls
+            // Varad's CVFS > ls
 
             else if(strcmp(Command[0], "ls") == 0)
             {
@@ -859,14 +859,14 @@ int main()
 
         else if(iCount == 2)
         {
-            // Marvellous CVFS > man creat
+            // Varad's CVFS > man creat
 
             if(strcmp(Command[0], "man") == 0)
             {
                 ManPage(Command[1]);
             }
             
-            // Marvellous CVFS > unlink Demo.txt
+            // Varad's CVFS > unlink Demo.txt
 
             else if(strcmp(Command[0], "unlink") == 0)
             {
@@ -887,7 +887,7 @@ int main()
                 }
             }
 
-            // Marvellous CVFS > stat Demo.txt
+            // Varad's CVFS > stat Demo.txt
 
             else if(strcmp(Command[0], "stat") == 0)
             {
@@ -904,7 +904,7 @@ int main()
                 }
             }
 
-            // Marvellous CVFS > write 3
+            // Varad's CVFS > write 3
 
             else if(strcmp(Command[0], "write") == 0)
             {
@@ -950,7 +950,7 @@ int main()
         
         else if(iCount == 3)
         {
-            // Marvellous CVFS > creat Ganesh.txt 3
+            // Varad's CVFS > creat Ganesh.txt 3
 
             if(strcmp(Command[0], "creat") == 0)
             {
@@ -976,7 +976,7 @@ int main()
 
             }
 
-            // Marvellous CVFS > read 3 10
+            // Varad's CVFS > read 3 10
 
             else if(strcmp(Command[0], "read") == 0)
             {
